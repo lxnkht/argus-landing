@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказать исполнительную документацию под ключ | Подбор подрядчиков за 24 часа - АРГУС</title>
+    <meta name="description" content="Бесплатный подбор проверенных подрядчиков для подготовки исполнительной документации. АОСР, ИОС, РД по ГОСТ. Сроки от 24 часов. ИП Охотников А.Б.">
+    <meta name="keywords" content="заказать исполнительную документацию, подготовка ИД, исполнительная документация под ключ, подбор подрядчиков, АОСР, ИОС, РД, инженер ПТО, строительная документация">
+    
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="АРГУС | Подбор подрядчиков для исполнительной документации за 24 часа">
+    <meta property="og:description" content="Бесплатный подбор проверенных исполнителей. АОСР, ИОС, РД по ГОСТ. Сроки от 24 часов.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://argusconsult.ru">
+    <meta property="og:image" content="https://argusconsult.ru/og-image.jpg">
+    
+    <!-- Schema.org JSON-LD микроразметка -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "АРГУС - Подбор подрядчиков для исполнительной документации",
+        "image": "https://argusconsult.ru/logo.png",
+        "description": "Сервис бесплатного подбора проверенных подрядчиков для подготовки исполнительной документации в строительстве. АОСР, ИОС, РД, исполнительные схемы.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "RU",
+            "addressRegion": "Московская область"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 55.7558,
+            "longitude": 37.6173
+        },
+        "url": "https://argusconsult.ru",
+        "email": "mailto:info@argusconsult.ru",
+        "founder": {
+            "@type": "Person",
+            "name": "Охотников А.Б."
+        },
+        "priceRange": "0 RUB",
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "18:00"
+        },
+        "serviceType": "Подбор подрядчиков для исполнительной документации",
+        "areaServed": {
+            "@type": "Country",
+            "name": "Россия"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Подбор подрядчиков для подготовки исполнительной документации",
+        "provider": {
+            "@type": "LocalBusiness",
+            "name": "АРГУС"
+        },
+        "description": "Бесплатный подбор проверенных подрядчиков для подготовки исполнительной документации: АОСР, ИОС, РД, исполнительные схемы. Срок подбора от 24 часов.",
+        "areaServed": {
+            "@type": "Country",
+            "name": "Россия"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "RUB",
+            "description": "Бесплатный подбор подрядчиков",
+            "availability": "https://schema.org/InStock"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Услуги по подбору подрядчиков",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Подбор подрядчика для АОСР"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Подбор специалиста по ИОС"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Подбор исполнителя для РД"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header with Logo */
+        .header {
+            background: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(30, 77, 123, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo img {
+            width: 80px;
+            height: auto;
+        }
+        
+        .logo-text {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #1e4d7b;
+            letter-spacing: 2px;
+        }
+        
+        .logo-tagline {
+            font-size: 0.9em;
+            color: #5a6b7c;
+            margin-top: -5px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e4d7b 0%, #2e7ab8 50%, #4a9fd8 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            color: white !important;
+            line-height: 1.2;
+        }
+        
+        .hero .subtitle {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            color: white !important;
+        }
+        
+        .hero .benefits {
+            font-size: 1.5em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            color: white !important;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px 35px;
+            border-radius: 12px;
+            display: inline-block;
+            text-align: left;
+            max-width: 650px;
+        }
+        
+        .hero .benefits br {
+            display: block;
+            margin: 10px 0;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #1e4d7b;
+            color: white !important;
+            padding: 22px 55px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.3em;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 10px 30px rgba(30, 77, 123, 0.4);
+            border: 2px solid transparent;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(30, 77, 123, 0.6);
+            background: #153a5f;
+        }
+        
+        .cta-button-small {
+            padding: 12px 30px;
+            font-size: 1em;
+            background: #1e4d7b;
+        }
+        
+        .cta-button-small:hover {
+            background: #153a5f;
+        }
+        
+        /* Features */
+        .features {
+            padding: 80px 0;
+            background: #f0f7fc;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 60px;
+            color: #1e4d7b;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(30, 77, 123, 0.1);
+            transition: transform 0.3s;
+            border-top: 4px solid #2e7ab8;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(30, 77, 123, 0.2);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            color: #2e7ab8;
+        }
+        
+        .feature-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #1e4d7b;
+        }
+        
+        .feature-card p {
+            color: #5a6b7c;
+            line-height: 1.8;
+        }
+        
+        /* How it Works */
+        .how-it-works {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 30px;
+            position: relative;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #1e4d7b 0%, #2e7ab8 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin: 0 auto 20px;
+            box-shadow: 0 5px 15px rgba(46, 122, 184, 0.3);
+        }
+        
+        .step h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #1e4d7b;
+        }
+        
+        .step p {
+            color: #5a6b7c;
+        }
+        
+        /* For Whom */
+        .for-whom {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #1e4d7b 0%, #2e7ab8 100%);
+            color: white;
+        }
+        
+        .for-whom .section-title {
+            color: white;
+        }
+        
+        .audience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .audience-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 35px 30px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .audience-card-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .audience-icon {
+            width: 40px;
+            height: 40px;
+            color: #6bb6ff;
+            flex-shrink: 0;
+        }
+        
+        .audience-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .audience-card h3 {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: white !important;
+            line-height: 1.3;
+            margin: 0;
+        }
+        
+        .audience-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .audience-card li {
+            padding: 10px 0 10px 32px;
+            position: relative;
+            color: white !important;
+            font-size: 0.95em;
+            line-height: 1.5;
+        }
+        
+        .audience-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            top: 10px;
+            color: #6bb6ff;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #2e7ab8 0%, #4a9fd8 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            color: white !important;
+        }
+        
+        .cta-section p {
+            font-size: 1.3em;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            color: white !important;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1e4d7b;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        footer p {
+            opacity: 0.9;
+            color: white !important;
+        }
+        
+        footer a {
+            color: #6bb6ff;
+            text-decoration: underline;
+        }
+        
+        /* Mobile */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2em; }
+            .hero .subtitle { font-size: 1.2em; }
+            .hero .benefits { 
+                font-size: 1.1em; 
+                padding: 20px 25px;
+                text-align: left;
+            }
+            .section-title { font-size: 2em; }
+            .cta-button { padding: 18px 35px; font-size: 1.1em; }
+            .logo-text { font-size: 1.4em; }
+            .logo img { width: 60px; }
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .feature-icon {
+                width: 60px;
+                height: 60px;
+            }
+            .audience-card-header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .audience-card h3 {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header with Logo -->
+    <header class="header" itemscope itemtype="https://schema.org/LocalBusiness">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="logo.png" alt="АРГУС - Логотип" itemprop="image">
+                    <div>
+                        <div class="logo-text" itemprop="name">АРГУС</div>
+                        <div class="logo-tagline" itemprop="description">Исполнительная документация</div>
+                    </div>
+                </div>
+                <div>
+                    <a href="https://t.me/yourbot" class="cta-button cta-button-small" target="_blank" itemprop="url">
+                        Telegram-бот →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" itemscope itemtype="https://schema.org/Service">
+        <div class="container">
+            <h1 itemprop="serviceType">Подберём подрядчиков для подготовки ИД за 24 часа</h1>
+            <p class="subtitle">Бесплатный подбор проверенных исполнителей для строительных организаций</p>
+            <div class="benefits">
+                ✓ Подберём исполнителя за 24 часа<br>
+                ✓ Все подрядчики проверены (опыт от 3 лет)<br>
+                ✓ Бесплатный подбор<br>
+            </div>
+            <br>
+            <a href="https://t.me/yourbot" class="cta-button" target="_blank" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <span itemprop="description">Найти подрядчика</span> →
+            </a>
+            <p style="margin-top: 30px; font-size: 1.5em; opacity: 0.9;">
+                Решили задачи 150+ строительных организациий
+            </p>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему работают с нами</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Быстро</h3>
+                    <p>Подберём подрядчика за 24 часа. Сэкономите 3–5 дней на самостоятельный поиск и проверку специалистов.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <circle cx="12" cy="12" r="6"></circle>
+                            <circle cx="12" cy="12" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3>Точно в цель</h3>
+                    <p>Подбираем специалистов под ваш объект: АОСР, ИОС, РД, исполнительные схемы. Только релевантные предложения.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Гарантия качества</h3>
+                    <p>Все подрядчики проверены: опыт от 3 лет, портфолио, рекомендации. Работаем только с профессионалами.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Бесплатно</h3>
+                    <p>Подбор подрядчиков — бесплатный. Вы платите только подрядчику за выполненную работу.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <h3>По ГОСТ</h3>
+                    <p>Специализация на документации: АОСР, ИОС, РД, исполнительные схемы. Знаем все требования технадзора.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Автоматизация</h3>
+                    <p>Система работает 24/7. Оставьте заявку в любое время — получите ответ в течение часа.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Как это работает</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Оставьте заявку</h3>
+                    <p>Перейдите в Telegram-бота и ответьте на 4 вопроса о вашем объекте</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Мы подбираем исполнителей</h3>
+                    <p>Анализируем ваш запрос и подбираем 2–3 проверенных подрядчика под вашу задачу</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Получите контакты</h3>
+                    <p>В течение 24 часов вы получите контакты подобранных специалистов</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Выберите лучшего</h3>
+                    <p>Сравните предложения, выберите исполнителя и начинайте работу</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Whom -->
+    <section class="for-whom">
+        <div class="container">
+            <h2 class="section-title">Для кого этот сервис</h2>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-card-header">
+                        <div class="audience-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-9a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v9"></path>
+                            </svg>
+                        </div>
+                        <h3>Строительные монтажные организации</h3>
+                    </div>
+                    <ul>
+                        <li>Нужна исполнительная документация для сдачи объекта</li>
+                        <li>Нет штатного инженера ПТО</li>
+                        <li>Требуется срочно подготовить документы</li>
+                        <li>Ищете надежного подрядчика на аутсорс</li>
+                    </ul>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-card-header">
+                        <div class="audience-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <h3>Генподрядчики и субподрядчики</h3>
+                    </div>
+                    <ul>
+                        <li>Нужно передать подготовку ИД на аутсорс</li>
+                        <li>Ищете исполнителей под конкретные объекты</li>
+                        <li>Требуется масштабировать подготовку документов</li>
+                        <li>Хотите снизить затраты на документацию</li>
+                    </ul>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-card-header">
+                        <div class="audience-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3>Застройщики и технические заказчики</h3>
+                    </div>
+                    <ul>
+                        <li>Нужна документация от подрядчиков</li>
+                        <li>Требуется контроль качества ИД</li>
+                        <li>Ищете экспертов для проверки документов</li>
+                        <li>Нужна помощь при сдаче объекта</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Готовы найти подрядчика?</h2>
+            <p>Присоединяйтесь к 150+ строительным организациям, которые уже экономят время и деньги</p>
+            <a href="https://t.me/yourbot" class="cta-button" target="_blank">
+                Найти подрядчика →
+            </a>
+            <p style="margin-top: 30px; font-size: 1.1em;">
+                📞 Или напишите нам: <a href="mailto:info@argusconsult.ru" style="color: white; text-decoration: underline;">info@argusconsult.ru</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 АРГУС - Сервис подбора подрядчиков для исполнительной документации</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">
+                ИП Охотников А.Б. | ОГРНИП 326508100011221
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
